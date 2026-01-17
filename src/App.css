@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  height: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #fff;
+  border: 1px solid black;
+}
+
+.logo-img {
+  width: 130px;
+  height: auto;
+}
+
+.header-nav {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin-top: 0;
+}
+
+.header-nav li {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.header-nav li:hover {
+  color: #ff6600;
+}
+.footer {
+  background: #f3f3f3;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #666;
+
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.restaurant-card{
+border: 1px solid black;
+width: 230px;
+height: auto;
+ word-wrap: break-word;
+ white-space: normal;
+margin: 30px;
+border-radius: 8px;
+padding: 6px;
+background-color: lightyellow
+}
+.restaurant-card-img{
+  width: 230px;
+  height: 200px;
+  border-radius: 8px;
+}
+.restaurants{
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 40px;
+
+  
+}
+
+.shimmer-card{
+  border: 1px solid lightcyan;
+width: 230px;
+height: 320px;
+ background-color: whitesmoke;
+margin: 30px;
+border-radius: 8px;
+padding: 6px;
+}
+.shimmer-img{
+   width: 230px;
+  height: 200px;
+  border-radius: 8px;
+  background-color: lightcyan;
+  text-align: center;
+  
+}
+
+.shimmer-img > p{
+  text-align: center;
+  margin-top: 100px;
+}
